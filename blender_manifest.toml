@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "geo_bake_batch"
+version = "0.0.1"
+name = "Geo Bake Batch"
+tagline = "Batch tools for Geometry Nodes baking"
+maintainer = "Mappsnet"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+copyright = [
+  "2025 Mappsnet",
+]
